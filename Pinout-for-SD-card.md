@@ -1,4 +1,5 @@
 Below is the pinout of SD card using www.etteam.com SD breakout board.
+
 Wiring done EP 2016-04-08
 
 |SD PIN|FPGA PIN|FUNCTION|
