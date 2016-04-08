@@ -2,6 +2,10 @@ Welcome to the fpga99 wiki!
 
 This project is an offshoot of Stuart Conner's [TMS9995 breadboard computer](http://www.avjd51.dsl.pipex.com/tms9995_breadboard/tms9995_breadboard.htm).
 
+Project [background](https://github.com/Speccery/fpga99/wiki/Project-background-and-history) discussion, how this came to be.
+
+Currently being added: SD card interface.
+
 It started as a straightforward copy of that design, the only difference being that I integrated all of the discrete logic into a GAL22V10D chip. I also added initially a TMS9901 parallel interface chip, as I was waiting for TMS9902 UART's to arrive. I got the board working with the firmware Stuart posted on his site. That was nice. I got in touch with Stuart to thank him for the design. He provided me with support on getting source code access to certain bits of code, and great support in general (thanks again Stuart!).
 ![GAL Version of the board](https://cloud.githubusercontent.com/assets/18168418/14378245/9721027a-fd7c-11e5-805b-a43b9fa9a31d.jpg)
 
