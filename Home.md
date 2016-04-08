@@ -8,6 +8,7 @@ Basically this is a breadboard having the following:
 * 256K FLASH ROM Pm29F002T
 * TMS9901 parallel IO port and interrupt controller
 * TMS9902 UART
+
 All of the above is wired to a basic Xilinx Spartan 6 FPGA board, featuring XC6SLX9 FPGA and FTDI FT232R UART to USB chip.
 
 Project [background](https://github.com/Speccery/fpga99/wiki/Project-background-and-history) discussion, how this came to be. The background also has some pictures of the mess of wires this thing is.
