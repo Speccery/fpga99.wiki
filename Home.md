@@ -15,6 +15,28 @@ Project [background](https://github.com/Speccery/fpga99/wiki/Project-background-
 Currently being added: [SD card interface](https://github.com/Speccery/fpga99/wiki/Pinout-for-SD-card).
 
 ### Memory map after reset
+After reset paging is disabled. 
+|Address range|Device|
+|-------------|------|
+| 0000..7FFF | Bottom 32K of Flash ROM |
+| 8000..EFFF | SRAM addresses 32K to 60K |
+| F000..F0FB | TMS9995 internal RAM |
+| F0FC..FF3F | SRAM roughly 60K to 64K|
+| FF40..FF4F | Memory page registers implemented by the FPGA |
+| FF50..FF5F | Test register, readonly, returns 5A |
+| FF60..FFF9 | SRAM |
+| FFFA..FFFB | TMS9995 decrementer |
+| FFFC..FFFF | TMS9995 NMI Workspace and PC |
+
+### Memory map when paging enabled
+There are 16 4K pages controlled by map registers FF40..FF4F. The internal registers and memory of the TMS9995 do not move, they always overlay what is externally mapped.
+
+|Page registers MSB|Bits 6..0|
+|------------------|---------|
+| 0=SRAM selected, 1=ROM selected|Page number in the respective device|
+The page number (7 bits) correspond to address bits A18 to A12 on the memory chips.
+
+Memory page register at FF40 controls memory the first 4K range (0000..0FFF), FF41 the second range (1000..1FFF) and so on.
 
 ### CRU IO Map
 |Address range|Device|
