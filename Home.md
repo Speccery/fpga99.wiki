@@ -27,7 +27,7 @@ After reset paging is disabled.
 | FF50..FF5F | Test register, readonly, returns 5A |
 | FF60..FFF9 | SRAM |
 | FFFA..FFFB | TMS9995 decrementer |
-| FFFC..FFFF | TMS9995 NMI Workspace and PC |
+| FFFC..FFFF | TMS9995 NMI Workspace and PC in TMS9995 internal RAM |
 
 ### Memory map when paging enabled
 There are 16 4K pages controlled by map registers FF40..FF4F. The internal registers and memory of the TMS9995 do not move, they always overlay what is externally mapped.
