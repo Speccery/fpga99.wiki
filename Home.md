@@ -1,5 +1,7 @@
 Welcome to the fpga99 wiki!
 
+This wiki has currently a few pages. I recommend the reader to look at the [background page](https://github.com/Speccery/fpga99/wiki/Project-background-and-history) for more details.
+
 This project is an offshoot of Stuart Conner's [TMS9995 breadboard computer](http://www.avjd51.dsl.pipex.com/tms9995_breadboard/tms9995_breadboard.htm).
 
 Basically this is a breadboard having the following:
@@ -11,7 +13,7 @@ Basically this is a breadboard having the following:
 
 All of the above is wired to a basic Xilinx Spartan 6 FPGA board, featuring XC6SLX9 FPGA and FTDI FT232R UART to USB chip.
 
-Project [background](https://github.com/Speccery/fpga99/wiki/Project-background-and-history) discussion, how this came to be. The background also has some pictures of the mess of wires this thing is.
+[Project background](https://github.com/Speccery/fpga99/wiki/Project-background-and-history) discussion, how this came to be. The background also has some pictures of the mess of wires this thing is.
 
 Currently being added: [SD card interface](https://github.com/Speccery/fpga99/wiki/Pinout-for-SD-card).
 
