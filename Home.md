@@ -16,6 +16,7 @@ Currently being added: [SD card interface](https://github.com/Speccery/fpga99/wi
 
 ### Memory map after reset
 After reset paging is disabled. 
+
 |Address range|Device|
 |-------------|------|
 | 0000..7FFF | Bottom 32K of Flash ROM |
@@ -39,6 +40,7 @@ The page number (7 bits) correspond to address bits A18 to A12 on the memory chi
 Memory page register at FF40 controls memory the first 4K range (0000..0FFF), FF41 the second range (1000..1FFF) and so on.
 
 ### CRU IO Map
+
 |Address range|Device|
 |-------------|------|
 |0000..003F|TMS9902 UART|
