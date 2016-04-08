@@ -1,6 +1,6 @@
 Welcome to the fpga99 wiki!
 
-This project is an offshoot of Stuart Conner's [TMS9995 breadboard computer]http://www.avjd51.dsl.pipex.com/tms9995_breadboard/tms9995_breadboard.htm).
+This project is an offshoot of Stuart Conner's [TMS9995 breadboard computer](http://www.avjd51.dsl.pipex.com/tms9995_breadboard/tms9995_breadboard.htm).
 
 It started as a straightforward copy of that design, the only difference being that I integrated all of the discrete logic into a GAL22V10D chip. I also added initially a TMS9901 parallel interface chip, as I was waiting for TMS9902 UART's to arrive. I got the board working with the firmware Stuart posted on his site. That was nice. I got in touch with Stuart to thank him for the design. He provided me with support on getting source code access to certain bits of code, and great support in general (thanks again Stuart!).
 
