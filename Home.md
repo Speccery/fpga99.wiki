@@ -25,7 +25,8 @@ After reset paging is disabled.
 | 0000..7FFF | Bottom 32K of Flash ROM |
 | 8000..EFFF | SRAM addresses 32K to 60K |
 | F000..F0FB | TMS9995 internal RAM |
-| F0FC..FF3F | SRAM roughly 60K to 64K|
+| F0FC..FF2F | SRAM roughly 60K to 64K|
+| FF30..FF3F | SPI controller |
 | FF40..FF4F | Memory page registers implemented by the FPGA |
 | FF50..FF5F | Test register, readonly, returns 5A |
 | FF60..FFF9 | SRAM |
