@@ -26,6 +26,7 @@ The SPI interface at 6MHz is so fast, and the TMS9995 so slow, that in practice 
     MOVB *R5,R7  ; Read receive shift register to R7
 
 In the above the last instruction MOVB *R5,R7 will read data before it is ready if the system is running with zero wait states and workspace is in internal SRAM. Inserting a NOP instruction before the read fixes this.
+
 Firmware is under development. The goal is to be able to boot from FAT filesystem.
 
 As of 2016-04-16 reading of partition table, boot sector decoding and root directory printing and decoding all work. Missing piece is just the ability to actually read a given file.
