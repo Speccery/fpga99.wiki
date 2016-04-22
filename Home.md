@@ -52,6 +52,7 @@ Memory page register at FF40 controls memory the first 4K range (0000..0FFF), FF
 |0140..0147|Memory control register in the FPGA, "flag_reg"|
 
 flag_reg.
-* Bit 0 (CRU 140) when zero, the first 32K of address space is occupied by bottom 32K of ROM.
-* Bit 1 (CRU 141) when one, enables memory paging functions of the FPGA.
-Both bits are zero after reset.
+* Bit 0 (CRU >140) when zero, the first 32K of address space is occupied by bottom 32K of ROM.
+* Bit 1 (CRU >141) when one, enables memory paging functions of the FPGA.
+
+Both bits are zero after reset, thus ROM is enabled and paging disabled initially.
